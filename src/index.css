@@ -1,0 +1,79 @@
+@import 'highlight.js/styles/github-dark.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.cm-editor {
+  height: 100%;
+}
+
+.cm-editor.cm-focused {
+  outline: none;
+}
+
+.prose pre {
+  margin: 0;
+  padding: 1rem;
+}
+
+.prose code {
+  font-family: JetBrains Mono, Consolas, monospace;
+}
+
+.remote-caret {
+  position: relative;
+  border-left: 2px solid black;
+  margin-left: -1px;
+  height: 1.2em;
+  top: 0.2em;
+  pointer-events: none;
+}
+
+.remote-caret::before {
+  content: '';
+  position: absolute;
+  left: -2px;
+  top: -0.4em;
+  border-radius: 50% 50% 50% 0;
+  border: 0.3em solid transparent;
+  border-left-color: inherit;
+  border-top-color: inherit;
+  transform: rotate(-45deg);
+}
+
+.remote-caret-label {
+  position: absolute;
+  top: -1.5em;
+  left: 0;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  color: white;
+  font-family: sans-serif;
+  font-weight: 500;
+  z-index: 1000;
+}
